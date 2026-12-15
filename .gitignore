@@ -6,3 +6,4 @@
 mvnw
 mvnw*
 *.iml
+/boot3-09-redis/target_test-classes/*

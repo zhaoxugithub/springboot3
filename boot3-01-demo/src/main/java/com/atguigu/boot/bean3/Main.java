@@ -5,12 +5,9 @@ import java.util.ServiceLoader;
 public class Main {
 
     public static void main(String[] args) {
+        // 会加载
+        // boot3-01-demo/src/main/resources/META-INF/services/com.atguigu.boot.bean3.IShout
         ServiceLoader<IShout> shouts = ServiceLoader.load(IShout.class);
-        for (IShout s : shouts) {
-            s.shout();
-        }
-
-        // 获取IShout 接口的实现类 有其他方法吗
-        IShout shout = shouts.iterator().next();
+        shouts.forEach(IShout::shout);
     }
 }
